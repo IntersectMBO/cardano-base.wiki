@@ -1,4 +1,4 @@
-## Unable to start repl
+## Unable to start REPL
 
 You may need to supply additional flags.  For example:
 
