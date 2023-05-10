@@ -1,4 +1,3 @@
 Welcome to the `cardano-base` wiki!
 
-## Development
-* [[Troubleshooting]]
+There is nothing interesting here.
